@@ -1,0 +1,18 @@
+# TransReliant T410 runtime dependencies
+# Install using: py -m pip install -r requirements.txt
+
+# Dashboard
+streamlit>=1.40.0
+plotly==5.24.1
+
+# Data processing and machine learning
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn==1.7.2
+joblib>=1.3.0
+
+# GTFS-Realtime collection and HTTP
+requests>=2.31.0
+urllib3>=2.0.0
+protobuf>=4.25.0,<6
+gtfs-realtime-bindings>=1.0.0
